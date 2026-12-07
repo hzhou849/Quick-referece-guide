@@ -2,6 +2,8 @@
 
 1. [Initial Setup](#initial-setup)
   - [Create Local Only Account](#create-local-only-account)
+* [Powershell help](#powershell-help)
+  - [Allow script execution](#allow-script-execution)
 
 
 ## Initial Setup
@@ -16,3 +18,14 @@ Method 1: Local Account Command (ms-cxh:localonly)
 3. Type start ms-cxh:localonly and press Enter.
 4. Enter a username and an optional password (if you set a password, fill out the security questions).
 5. Select your privacy settings and finis
+
+
+## Powershell help
+
+## Allow Script Execution
+Whether in an ssh session or local powershell session, if you have trouble running .ps1 scripts
+you may have to enable permissions first with:
+* I think this is a one-time activation
+```ps
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
