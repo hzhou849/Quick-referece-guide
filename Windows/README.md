@@ -3,7 +3,8 @@
 1. [Initial Setup](#initial-setup)
   - [Create Local Only Account](#create-local-only-account)
 * [Powershell help](#powershell-help)
-  - [Allow script execution](#allow-script-execution)
+    - [Allow script execution](#allow-script-execution)
+    - [Aliases](#aliases)
 
 
 ## Initial Setup
@@ -28,4 +29,19 @@ you may have to enable permissions first with:
 * I think this is a one-time activation
 ```ps
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
+## Aliases
+To create alias run:
+```ps
+edit $PROFILE
+```
+Example of alias:
+```ps
+Set-PSReadlineOption -BellStyle None
+function goto-python { Set-Location "C:\Development\python" }
+# function goto-proj { Set-Location "C:\Development\python\tb_server_project\mdt_csr_generator" }
+# function goto-proj { Set-Location "C:\Development\python\tb_server_project\tb_server_tester_v3_mdt" }
+function goto-proj { Set-Location "C:\Development\python\AI_project\test_script_excel_converter" }
+function goto-dev-git { Set-Location "C:\Development\ENG_SERVICES\" }
 ```
