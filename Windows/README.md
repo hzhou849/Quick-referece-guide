@@ -27,17 +27,17 @@ Method 1: Local Account Command (ms-cxh:localonly)
 Whether in an ssh session or local powershell session, if you have trouble running .ps1 scripts
 you may have to enable permissions first with:
 * I think this is a one-time activation
-```ps
+```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
 ## Aliases
 To create alias run:
-```ps
+```powershell
 edit $PROFILE
 ```
 Example of alias:
-```ps
+```powershell
 Set-PSReadlineOption -BellStyle None
 function goto-python { Set-Location "C:\Development\python" }
 # function goto-proj { Set-Location "C:\Development\python\tb_server_project\mdt_csr_generator" }
