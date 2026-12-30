@@ -6,6 +6,8 @@
     - [Allow script execution](#allow-script-execution)
     - [Aliases](#aliases)
 
+2. [Wake Sleep](#wake-sleep)
+
 
 ## Initial Setup
 
@@ -44,4 +46,17 @@ function goto-python { Set-Location "C:\Development\python" }
 # function goto-proj { Set-Location "C:\Development\python\tb_server_project\tb_server_tester_v3_mdt" }
 function goto-proj { Set-Location "C:\Development\python\AI_project\test_script_excel_converter" }
 function goto-dev-git { Set-Location "C:\Development\ENG_SERVICES\" }
+```
+
+## 2. Wake Sleep 
+Open a termianl with admin privileges
+
+i. basic commands
+```powershell
+powercfg /lastwake
+powercfg /devicequery wake_armed
+```
+* Find the item in the list that is armed
+```powershell
+powercfg /devicedisablewake "MediaTek Wi-Fi 7 MT7927 Wireless LAN Card"
 ```
